@@ -1,9 +1,9 @@
 // dashboard.js â€” MÃ³dulo de MÃ©tricas de Vendas
 // Gerado automaticamente â€” aguardando review
  
-let BASE_URL = 'https://api.empresa.com';
-let TAXA_IMPOSTO = 0.15;
-let LIMITE_ALERTA = 100;
+const BASE_URL = 'https://api.empresa.com';
+const TAXA_IMPOSTO = 0.15;
+const LIMITE_ALERTA = 100;
  
 let metricas = {};
 let usuariosCache = null;
